@@ -9,11 +9,19 @@
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=19&pause=1000&color=9B78B8&center=true&vCenter=true&width=650&lines=Exploring+South+Korea's+Demographic+Patterns;Turning+Raw+Data+Into+Meaningful+Insights;Visualizing+Births%2C+Deaths+%26+Population+Growth" alt="Typing SVG" />
 </p>
 
-<p align="center">
+ <p align="center">
   <img src="https://img.shields.io/badge/Python-Data%20Analysis-9B8AC4?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Project-Exploratory%20Data%20Analysis-E8A7C4?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Region-South%20Korea-B6DCCB?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Period-2000--2022-F4C6A6?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <a href="https://prajithamary.github.io/Korean-Demographics-EDA/DASHBOARD.html">
+    <img src="https://img.shields.io/badge/Explore-Live%20Dashboard-0047A0?style=for-the-badge&logo=plotly&logoColor=white" />
+  </a>
+  <img src="https://img.shields.io/badge/Charts-Interactive-CD2E3A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Completed-B6DCCB?style=for-the-badge" />
 </p>
 
 ---
